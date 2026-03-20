@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Min PRAO på Karolinska Institutet</title>
+    <meta
+        name="description"
+        content="En modern och responsiv hemsida om min PRAO på Karolinska Institutet med fokus på AI, programmering och forskning."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
+        rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+    <div class="loader" aria-hidden="true">
+        <div class="loader-mark"></div>
+        <p class="loader-text">Laddar upplevelsen</p>
+    </div>
+    <div class="page-shell">
+        <header class="topbar">
+            <a class="brand" href="#top" aria-label="Till startsidan">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" role="presentation">
+                        <rect x="6" y="6" width="36" height="36" rx="14"></rect>
+                        <path d="M17 28.5L23 19L27.5 25L31 20L35 28.5"></path>
+                        <circle cx="18" cy="17" r="2.5"></circle>
+                    </svg>
+                </span>
+                <span class="brand-text">PRAO</span>
+            </a>
+            <nav class="nav">
+                <a href="#om">Om veckan</a>
+                <a href="#bilder">Bilder</a>
+                <a href="#reflektion">Reflektion</a>
+                <button
+                    class="theme-toggle"
+                    id="theme-toggle"
+                    type="button"
+                    aria-label="Växla mörkt läge"
+                    aria-pressed="false"
+                >
+                    <span class="theme-toggle-label">Dark mode</span>
+                </button>
+            </nav>
+        </header>
+
+        <main id="top">
+            <section class="hero">
+                <div class="hero-parallax" aria-hidden="true"></div>
+                <div class="hero-inner reveal slide-up">
+                    <p class="eyebrow">Karolinska Institutet · Biomedicum</p>
+                    <h1>Min PRAO på Karolinska Institutet</h1>
+                    <p class="hero-subtitle">En vecka med AI, programmering och forskning</p>
+                    <p class="hero-text">
+                        Under min första vecka på PRAO har jag varit på Karolinska Institutet i Biomedicum,
+                        där jag har fått lära mig om AI, programmering och forskning. Byggnaden innehåller
+                        många olika sektioner där man forskar om allt från cancer till artificiell intelligens.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button primary" href="#bilder">Se bilder</a>
+                        <a class="button secondary" href="#reflektion">Läs min reflektion</a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="om" class="section intro">
+                <div class="section-heading reveal slide-right">
+                    <p class="section-label">Om veckan</p>
+                    <h2>AI, kod och forskning i samma miljö</h2>
+                </div>
+
+                <div class="intro-grid">
+                    <article class="info-card reveal slide-up">
+                        <p>
+                            Under veckan har jag fått testa på att programmera, bygga egna hemsidor och
+                            till och med skapa enkla spel. Jag har också lärt mig hur AI används inom
+                            forskning, till exempel för att beräkna strukturer på proteiner. Detta är
+                            viktigt eftersom det kan hjälpa forskare att utveckla mediciner snabbare och
+                            mer effektivt.
+                        </p>
+                    </article>
+
+                    <article class="info-card reveal slide-up delay-1">
+                        <p>
+                            Min handledare har hjälpt mig att komma igång med både kodning och AI, och
+                            visat hur dessa används i verkliga forskningsprojekt.
+                        </p>
+                        <p>
+                            Det har ibland varit utmanande, särskilt programmeringen, men också väldigt
+                            roligt och lärorikt. Jag tyckte särskilt om att skapa egna spel och hemsidor.
+                        </p>
+                    </article>
+
+                    <article class="info-card highlight reveal slide-up delay-2">
+                        <p class="mini-label">Framåt</p>
+                        <p>
+                            I framtiden skulle jag kunna tänka mig att arbeta med något inom AI, eftersom
+                            det är ett område som växer snabbt och har stor betydelse för samhället.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="bilder" class="section gallery-section">
+                <div class="section-heading reveal slide-right">
+                    <p class="section-label">Min PRAO i bilder</p>
+                    <h2>Miljöer, verktyg och vardag under veckan</h2>
+                </div>
+
+                <div class="gallery">
+                    <article class="gallery-card reveal slide-up">
+                        <div class="image-frame">
+                            <img
+                                src="images/entre.jpg"
+                                alt="Entrén till byggnaden på Karolinska Institutet"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </div>
+                        <div class="gallery-copy">
+                            <p class="gallery-kicker">Bild 1 · Entré</p>
+                            <p>
+                                När jag först kom in i byggnaden tänkte jag att den var väldigt stor och
+                                modern. Den var nyrenoverad och hade en futuristisk känsla med avancerad
+                                teknologi. Det kändes spännande att få vara i en sådan miljö där viktig
+                                forskning sker.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-card reverse reveal slide-up">
+                        <div class="image-frame">
+                            <img
+                                src="images/arbetsplats.jpg"
+                                alt="Ett rum där många personer arbetar och studerar"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </div>
+                        <div class="gallery-copy">
+                            <p class="gallery-kicker">Bild 2 · Arbetsplats</p>
+                            <p>
+                                I detta rum satt många personer och arbetade eller studerade. Alla hade
+                                olika uppgifter, till exempel studenter inom civilingenjörsprogram eller
+                                sjuksköterskeutbildning. Det var oftast ganska tyst och fokuserat, men
+                                ibland pratade man med varandra för att få hjälp. Här arbetade man bland
+                                annat med att förstå strukturer på proteiner.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-card reveal slide-up">
+                        <div class="image-frame">
+                            <img
+                                src="images/bildgata.jpg"
+                                alt="Platsen där jag arbetade under min PRAO"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </div>
+                        <div class="gallery-copy">
+                            <p class="gallery-kicker">Bild 3 · Min arbetsplats</p>
+                            <p>
+                                Här är platsen där jag arbetade under min PRAO. Jag använde datorn för att
+                                programmera, testa AI och skapa egna projekt som hemsidor och spel.
+                                Datorn var mitt viktigaste verktyg under veckan eftersom nästan allt arbete
+                                skedde digitalt.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-card reverse reveal slide-up">
+                        <div class="image-frame">
+                            <img
+                                src="images/min-arbetsplats.jpg"
+                                alt="Dator som används som ett viktigt verktyg"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </div>
+                        <div class="gallery-copy">
+                            <p class="gallery-kicker">Bild 4 · Viktigt verktyg</p>
+                            <p>
+                                Datorn är ett av de viktigaste verktygen inom detta yrke. Den används för
+                                programmering, forskning och för att arbeta med AI. Inom forskningen kan
+                                man till exempel använda datorer för att analysera data och beräkna
+                                proteinstrukturer, vilket kan bidra till att utveckla nya mediciner.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-card reveal slide-up">
+                        <div class="image-frame">
+                            <img
+                                src="images/verktyg.jpg"
+                                alt="Närbild på ett tangentbord"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </div>
+                        <div class="gallery-copy">
+                            <p class="gallery-kicker">Bild 5 · Bildgåta</p>
+                            <p>
+                                Detta är en närbild på ett tangentbord, som är ett verktyg som används
+                                hela tiden i arbetet. Man använder det för att skriva kod, söka information
+                                och kommunicera. Tangentbordet är särskilt viktigt inom programmering
+                                eftersom varje liten detalj i koden måste skrivas exakt rätt.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="reflektion" class="section reflection">
+                <div class="reflection-shell reveal slide-up">
+                    <div class="section-heading compact slide-right reveal">
+                        <p class="section-label">Reflektion</p>
+                        <h2>Vad jag tar med mig från min PRAO</h2>
+                    </div>
+
+                    <div class="reflection-grid">
+                        <article class="reflection-card reveal slide-up">
+                            <p>
+                                Under min PRAO har jag lärt mig mycket om både programmering och AI. Jag
+                                har förstått hur viktigt AI har blivit inom forskning, särskilt inom medicin.
+                            </p>
+                        </article>
+                        <article class="reflection-card reveal slide-up delay-1">
+                            <p>
+                                Det svåraste var programmeringen eftersom det var ganska avancerat, men med
+                                hjälp av min handledare blev det lättare att förstå.
+                            </p>
+                        </article>
+                        <article class="reflection-card reveal slide-up delay-2">
+                            <p>
+                                Det roligaste var att skapa egna spel och hemsidor, eftersom jag kunde vara
+                                kreativ och se resultat direkt.
+                            </p>
+                        </article>
+                        <article class="reflection-card large reveal slide-up delay-3">
+                            <p>
+                                Den här veckan har fått mig att inse hur viktig teknik är för framtiden, och
+                                jag kan tänka mig att arbeta med något inom AI i framtiden.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
